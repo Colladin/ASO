@@ -52,8 +52,7 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 > Describe aquí qué se comprueba en este apartado y qué resultado esperabas.
 
 ### 5.1 Comprobación 1
-![Comprobación 5.1](Evidencias/UsuarioNuevo_Apartado5.png)
-
+![Comprobación 5.1](Evidencias/Comandos_Apartado5.png)
 ### 5.2 Comprobación 2
 
 - **Comando / acción:** `...`
