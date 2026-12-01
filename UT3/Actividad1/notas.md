@@ -16,8 +16,8 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 | Dominio | lgr.internal | **dcg.internal** |
 | Subred NAT | 192.168.50.0/24 | **192.168.154.0/24** |
 | Puerta de enlace | 192.168.50.2 | **192.168.154.2** |
-| IP del DC | 192.168.50.10 | _(completar)_ |
-| IP del cliente | 192.168.50.20 | _(completar)_ |
+| IP del DC | 192.168.50.10 | **192.168.154.151** |
+| IP del cliente | 192.168.50.20 | **192.168.154.20** |
 
 ---
 
@@ -26,38 +26,18 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 > Describe aquí qué se comprueba en este apartado y qué resultado esperabas.
 
 ### 3.1 Comprobación 1
-
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
 ![Comprobación 3.1](Evidencias/Nivelfuncional_Apartado3.png)
 
 ### 3.2 Comprobación 2
-
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
 ![Comprobación 3.2](Evidencias/CatalogoGlobal_Apartado3.png)
 
 ### 3.3 Comprobación 3
-
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
 ![Comprobación 3.3](Evidencias/CatalogoGlobal_Apartado3.png)
 
 ### 3.4 Comprobación 4
-
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
 ![Comprobación 3.4](Evidencias/CatalogoGlobal_Apartado3.png)
 
 ### 3.5 Comprobación 5
-
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
 ![Comprobación 3.5](Evidencias/CatalogoGlobal_Apartado3.png)
 
 ### 3.6 Comprobación 6
