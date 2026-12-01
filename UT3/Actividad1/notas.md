@@ -34,10 +34,7 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 
 ### 3.2 Comprobación 2
 
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
-🔗 [Ver captura 3.2](Evidencias/nombre_de_la_foto.png)
+🔗 [Ver captura 3.2](Evidencias/Nivelfuncional_Apartado3.png)
 
 ---
 
