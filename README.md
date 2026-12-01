@@ -11,21 +11,85 @@ GitHub: [@Colladin](https://github.com/Colladin)
 
 ---
 
-## 🕒 Historial de cambios
+## 📂 Estructura del repositorio
 
-Resumen de la actividad reciente del repositorio, tal y como se ve en la rama `main`:
+```text
+ASO/
+├── UT1/          # Unidad de Trabajo 1
+├── UT2/          # Unidad de Trabajo 2
+│   └── UT2-script-ASO/   # Scripts de la unidad
+├── UT3/          # Unidad de Trabajo 3
+│   └── Actividad1/
+│       ├── Evidencias/   # Capturas de las comprobaciones
+│       └── notas.md      # Tabla de datos, comprobaciones y problemas
+└── README.md     # Este archivo
+```
 
-| Commit | Mensaje | Descripción |
-|--------|---------|-------------|
-| `f33419f` | `Delete UT2/UT2-script-ASO/actividad2.sh` | Último commit: se elimina el script `actividad2.sh` de la UT2. |
-| — | `Add files via upload` | Se suben los archivos de la UT1 directamente desde la web de GitHub. |
-| — | `Initial commit` | Creación del repositorio y del README inicial. |
+| Carpeta / Archivo | Descripción | Último cambio |
+|-------------------|-------------|---------------|
+| 📁 `UT1` | Actividades de la primera unidad de trabajo (`Actividad2` y `Actividad 3`). | La semana pasada |
+| 📁 `UT2` | Actividades (`Actividad1`, `Actividad 2` y `Actividad 3`) y scripts en Bash, como el de comprobación de existencia de usuarios. | La semana pasada |
+| 📁 `UT3` | Tercera unidad de trabajo (RA1). Contiene la `Actividad1` con sus notas y las capturas de las comprobaciones. | Hace unas horas |
+| 📄 `README.md` | Documento de presentación del repositorio. | La semana pasada |
+
+---
+
+## 🆕 Novedades: UT3
+
+La **UT3** incluye de momento la **Actividad 1**, que se documenta en [`UT3/Actividad1/notas.md`](UT3/Actividad1/notas.md):
+
+- 📊 Tabla de datos usados en la práctica (iniciales, dominio, subred, puerta de enlace e IPs).
+- ✅ Comprobaciones de los apartados 3 y 5, con sus capturas.
+- ⚠️ Problemas encontrados y cómo se resolvieron.
+- 📁 Carpeta `Evidencias` con todas las capturas de pantalla.
+
+---
+
+## 🕒 Actividad reciente
+
+| Mensaje del commit | Descripción |
+|--------------------|-------------|
+| `Add files via upload` | Se suben los archivos de la UT3. |
+| `Add user existence check script` | Se añade a la UT2 un script que comprueba si existe un usuario. |
+| `Update readme.md` | Se actualiza el readme de la UT1. |
+| `Update README.md` | Se actualiza el README principal. |
 
 ---
 
 ## 🌿 Ramas
 
 - **`main`** → rama principal, donde se encuentra todo el contenido actual del repositorio.
+
+---
+
+## 🧰 Lenguajes
+
+Según GitHub, el repositorio está formado por **Shell (98,6 %)** y **PowerShell (1,4 %)**.
+
+---
+
+## 🚀 Cómo usar este repositorio
+
+### Clonar el repositorio
+
+```bash
+git clone https://github.com/Colladin/ASO.git
+cd ASO
+```
+
+### Ejecutar un script de la UT2
+
+```bash
+cd UT2/UT2-script-ASO
+chmod +x nombre_del_script.sh
+./nombre_del_script.sh
+```
+
+### Actualizar tu copia local
+
+```bash
+git pull origin main
+```
 
 ---
 
@@ -36,10 +100,17 @@ Resumen de la actividad reciente del repositorio, tal y como se ve en la rama `m
 - Instalación y configuración de sistemas operativos.
 - Gestión de usuarios, grupos y permisos.
 - Administración de procesos y servicios.
-- Automatización de tareas mediante **scripts en Bash**.
+- Automatización de tareas mediante **scripts en Bash** y **PowerShell**.
+
+---
+
+## 📝 Notas
+
+- Cada carpeta `UTx` corresponde a una **Unidad de Trabajo** de la asignatura.
+- El repositorio se irá ampliando a medida que avance el curso.
 
 ---
 
 <p align="center">
-  Hecho por <b>Diego Collado Gómez</b>
+  Hecho con ☕ por <b>Diego Collado Gómez</b>
 </p>
