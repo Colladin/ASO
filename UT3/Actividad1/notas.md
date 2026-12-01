@@ -64,6 +64,7 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 | Problema | Causa | Solución |
 |----------|-------|----------|
 | No podia clonar la maquina | Tenia la contraseña encriptada | Desencriptando |
+| No podia entrar a internet |  Tenia el reenviador mal puesto | Cambiando el reenviador |
 
 ---
 
