@@ -49,7 +49,7 @@ chmod +x echo_printf.sh
 ## 📝 Notas
 
 - Los scripts están pensados para ejecutarse en un sistema **Linux** con **Bash**.
-- Cada `BloqueX` agrupa los ejercicios de una parte de la unidad.
+- Cada Bloque agrupa los ejercicios de una parte de la unidad.
 
 ---
 
