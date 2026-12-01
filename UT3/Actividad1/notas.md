@@ -37,7 +37,7 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 - **Comando / acción:** `...`
 - **Resultado:** _(explicar qué muestra la captura)_
 
-![Comprobación 3.2](Evidencias/nombre_de_la_foto.png)
+![Comprobación 3.2](Evidencias/CatalogoGlobal_Apartado3.png)
 
 ---
 
