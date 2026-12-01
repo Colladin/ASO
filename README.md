@@ -34,34 +34,6 @@ ASO/
 
 ---
 
-## 🆕 Novedades: UT3
-
-La **UT3** incluye de momento la **Actividad 1**, que se documenta en [`UT3/Actividad1/notas.md`](UT3/Actividad1/notas.md):
-
-- 📊 Tabla de datos usados en la práctica (iniciales, dominio, subred, puerta de enlace e IPs).
-- ✅ Comprobaciones de los apartados 3 y 5, con sus capturas.
-- ⚠️ Problemas encontrados y cómo se resolvieron.
-- 📁 Carpeta `Evidencias` con todas las capturas de pantalla.
-
----
-
-## 🕒 Actividad reciente
-
-| Mensaje del commit | Descripción |
-|--------------------|-------------|
-| `Add files via upload` | Se suben los archivos de la UT3. |
-| `Add user existence check script` | Se añade a la UT2 un script que comprueba si existe un usuario. |
-| `Update readme.md` | Se actualiza el readme de la UT1. |
-| `Update README.md` | Se actualiza el README principal. |
-
----
-
-## 🌿 Ramas
-
-- **`main`** → rama principal, donde se encuentra todo el contenido actual del repositorio.
-
----
-
 ## 🧰 Lenguajes
 
 Según GitHub, el repositorio está formado por **Shell (98,6 %)** y **PowerShell (1,4 %)**.
