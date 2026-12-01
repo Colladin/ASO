@@ -32,7 +32,8 @@ Colección de **scripts en Bash** de la **Unidad de Trabajo 2** de la asignatura
 
 ## 🚀 Cómo ejecutar un script
 
-```bash
+```
+bash
 # Entrar en la carpeta
 cd ASO/UT2/UT2-script-ASO
 
@@ -42,6 +43,7 @@ chmod +x echo_printf.sh
 # Ejecutarlo
 ./echo_printf.sh
 
+```
 ---
 
 ## 📝 Notas
