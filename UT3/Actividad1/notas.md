@@ -53,37 +53,17 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 
 ### 5.1 Comprobación 1
 ![Comprobación 5.1](Evidencias/Comandos_Apartado5.png)
+
 ### 5.2 Comprobación 2
-
-- **Comando / acción:** `...`
-- **Resultado:** _(explicar qué muestra la captura)_
-
 ![Comprobación 5.2](Evidencias/Comandos_Apartado5.png)
-```
-nltest /dsgetdc:dcg.internal
-           DC: \\SRV-DCG-DC01.dcg.internal
-      Dirección: \\192.168.154.151
-     GUID del DOM: 9f34d5f9-596b-4884-8bb0-ef57a7e95c16
-     Nombre del DOM: dcg.internal
-  Nombre del bosque: dcg.internal
- Nombre de sitio DC: Default-First-Site-Name
-Nuestro nombre de sitio: Default-First-Site-Name
-        Marcas: PDC GC DS LDAP KDC TIMESERV GTIMESERV WRITABLE DNS_DC DNS_DOMAIN DNS_FOREST CLOSE_SITE FULL_SECRET WS DS_8 DS_9 DS_10 LISTA DE CLAVES DS_13
-El comando se completó correctamente
-```
+
 ---
 
 ## ⚠️ Problemas encontrados
 
 | Problema | Causa | Solución |
 |----------|-------|----------|
-| _(describir el problema)_ | _(por qué ocurrió)_ | _(cómo lo resolví)_ |
-
----
-
-## 💡 Conclusión
-
-_(Breve resumen de lo aprendido. Estas notas me servirán como guía para las siguientes actividades.)_
+| No podia clonar la maquina | Tenia la contraseña encriptada | Desencriptando |
 
 ---
 
