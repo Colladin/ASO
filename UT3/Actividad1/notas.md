@@ -6,16 +6,6 @@
 
 ---
 
-## 📂 Contenido de la carpeta
-
-| Archivo / Carpeta | Descripción |
-|-------------------|-------------|
-| 📄 `notas.md` | Este documento: tabla de datos, comprobaciones y problemas encontrados. |
-| 📁 `Evidencias` | Capturas de pantalla de las comprobaciones de los apartados 3 y 5. |
-| 📄 `promocion.ps1` | Script de PowerShell que realiza la promoción (ver *Script*). |
-
----
-
 ## 📊 Tabla de datos
 
 Valores que he usado en lugar de los del ejemplo. En todos los comandos se sustituyen `xxx`, `XXX` y `192.168.50` por estos datos.
