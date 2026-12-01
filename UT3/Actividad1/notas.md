@@ -39,6 +39,40 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 
 ![Comprobación 3.2](Evidencias/CatalogoGlobal_Apartado3.png)
 
+### 3.3 Comprobación 3
+
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.3](Evidencias/CatalogoGlobal_Apartado3.png)
+
+### 3.4 Comprobación 4
+
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.4](Evidencias/CatalogoGlobal_Apartado3.png)
+
+### 3.5 Comprobación 5
+
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.5](Evidencias/CatalogoGlobal_Apartado3.png)
+
+### 3.6 Comprobación 6
+
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.6](Evidencias/CatalogoGlobal_Apartado3.png)
+
+### 3.7 Comprobación 7
+
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.7](Evidencias/CatalogoGlobal_Apartado3.png)
 ---
 
 ## ✅ Apartado 5: Comprobaciones
