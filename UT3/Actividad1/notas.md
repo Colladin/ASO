@@ -27,11 +27,17 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 
 ### 3.1 Comprobación 1
 
-🔗 [Ver captura 3.1](Evidencias/Nivelfuncional_Apartado3.png)
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.1](Evidencias/Nivelfuncional_Apartado3.png)
 
 ### 3.2 Comprobación 2
 
-🔗 [Ver captura 3.2](Evidencias/Nivelfuncional_Apartado3.png)
+- **Comando / acción:** `...`
+- **Resultado:** _(explicar qué muestra la captura)_
+
+![Comprobación 3.2](Evidencias/nombre_de_la_foto.png)
 
 ---
 
@@ -44,14 +50,14 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 - **Comando / acción:** `...`
 - **Resultado:** _(explicar qué muestra la captura)_
 
-🔗 [Ver captura 5.1](Evidencias/nombre_de_la_foto.png)
+![Comprobación 5.1](Evidencias/nombre_de_la_foto.png)
 
 ### 5.2 Comprobación 2
 
 - **Comando / acción:** `...`
 - **Resultado:** _(explicar qué muestra la captura)_
 
-🔗 [Ver captura 5.2](Evidencias/nombre_de_la_foto.png)
+![Comprobación 5.2](Evidencias/nombre_de_la_foto.png)
 
 ---
 
