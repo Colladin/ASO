@@ -1,57 +1,46 @@
-# 🖥️ ASO
+# 🖥️ ASO · Administración de Sistemas Operativos
 
-> Repositorio de la asignatura **ASO (Administración de Sistemas Operativos)**, donde voy guardando las actividades, prácticas y scripts de cada unidad de trabajo.
+Repositorio con las actividades, prácticas y scripts de la asignatura **ASO**, organizado por Unidades de Trabajo (UT).
 
----
-
-## 👤 Autor
-
-**Diego Collado Gómez**
-GitHub: [@Colladin](https://github.com/Colladin)
+**Autor:** Diego Collado Gómez · [@Colladin](https://github.com/Colladin)
 
 ---
 
-## 📂 Estructura del repositorio
+## 🧭 Índice
+
+| Unidad | Tema | Contenido |
+|--------|------|-----------|
+| [📗 UT1](UT1/) | Acceso remoto y cuentas | [Actividad 2](UT1/Actividad2/) (RDP) · [Actividad 3](UT1/Actividad3/) (cuentas, SSH y Webmin) |
+| [📘 UT2](UT2/) | Scripts en Bash | [Actividad 1](UT2/Actividad1/) · [Actividad 2](UT2/Actividad2/) · [Actividad 3](UT2/Actividad3/) · [Ejercicios por bloques](UT2/Ejercicios/) |
+| [📙 UT3](UT3/) | Active Directory (RA1) | [Actividad 1](UT3/Actividad1/) |
+
+## 📂 Estructura
 
 ```text
 ASO/
-├── UT1/          # Unidad de Trabajo 1
-├── UT2/          # Unidad de Trabajo 2
-│   └── UT2-script-ASO/   # Scripts de la unidad
-├── UT3/          # Unidad de Trabajo 3
-│   └── Actividad1/
-│       ├── Evidencias/   # Capturas de las comprobaciones
-│       └── notas.md      # Tabla de datos, comprobaciones y problemas
-└── README.md     # Este archivo
+├── UT1/   Actividad2, Actividad3
+├── UT2/   Actividad1, Actividad2, Actividad3, Ejercicios (Bloque1–8)
+├── UT3/   Actividad1 (notas, evidencias y script de promoción)
+└── README.md
 ```
 
-| Carpeta / Archivo | Descripción | Último cambio |
-|-------------------|-------------|---------------|
-| 📁 `UT1` | Actividades de la primera unidad de trabajo (`Actividad2` y `Actividad 3`). | La semana pasada |
-| 📁 `UT2` | Actividades (`Actividad1`, `Actividad 2` y `Actividad 3`) y scripts en Bash, como el de comprobación de existencia de usuarios. | La semana pasada |
-| 📁 `UT3` | Tercera unidad de trabajo (RA1). Contiene la `Actividad1` con sus notas y las capturas de las comprobaciones. | Hace unas horas |
-| 📄 `README.md` | Documento de presentación del repositorio. | La semana pasada |
-
----
+Cada actividad tiene su propio `README.md` con lo realizado y, cuando existe, un `enunciado.md` con el guion original.
 
 ## 📚 ¿Qué es ASO?
 
-**ASO** corresponde a la asignatura de **Administración de Sistemas Operativos**, en la que se trabajan contenidos como:
+Asignatura en la que se trabaja:
 
 - Instalación y configuración de sistemas operativos.
 - Gestión de usuarios, grupos y permisos.
-- Administración de procesos y servicios.
-- Automatización de tareas mediante **scripts en Bash** y **PowerShell**.
-
----
+- Acceso remoto (SSH, RDP) y administración de servicios.
+- Automatización con **Bash** y **PowerShell**.
+- Dominios con **Active Directory**.
 
 ## 📝 Notas
 
-- Cada carpeta `UTx` corresponde a una **Unidad de Trabajo** de la asignatura.
-- El repositorio se irá ampliando a medida que avance el curso.
+- Cada carpeta `UTx` es una Unidad de Trabajo.
+- El repositorio se amplía a medida que avanza el curso.
 
 ---
 
-<p align="center">
-  Hecho con ☕ por <b>Diego Collado Gómez</b>
-</p>
+<p align="center">Hecho con ☕ por <b>Diego Collado Gómez</b></p>
