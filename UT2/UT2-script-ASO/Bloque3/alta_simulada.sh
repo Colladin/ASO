@@ -13,3 +13,10 @@ read -r -s -p "Contraseña: " clave
 # NOTA: con -s, al pulsar Intro tampoco se ve el salto de línea.
 #       Este echo vacío lo añade para que el resumen empiece en otra línea.
 echo
+
+# NOTA: ${#clave} es el número de caracteres de la variable. Se muestra
+#       solo la longitud: una contraseña nunca debe escribirse en pantalla.
+echo "--- Resumen del alta ---"
+echo "Usuario:      $usuario"
+echo "Departamento: $departamento"
+echo "Contraseña:   ${#clave} caracteres"
