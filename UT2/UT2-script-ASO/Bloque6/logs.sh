@@ -1,4 +1,4 @@
-# !/bin/bash
+#!/bin/bash
 
 # Contador de ficheros: empieza en 0, ANTES del bucle.
 total=0
