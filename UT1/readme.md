@@ -1,17 +1,19 @@
 # 📗 UT1 · ASO
 
-Carpeta de la **Unidad de Trabajo 1** de la asignatura **ASO (Administración de Sistemas Operativos)**.
+**Unidad de Trabajo 1:** acceso remoto y gestión de cuentas.
 
-**Autor:** Diego Collado Gómez ([@Colladin](https://github.com/Colladin))
+**Autor:** Diego Collado Gómez · [@Colladin](https://github.com/Colladin)
 
 ---
 
 ## 📂 Contenido
 
-| Carpeta / Archivo | Descripción |
-|-------------------|-------------|
-| 📁 `Actividad2` | Resolución de la segunda actividad de la unidad. Subida mediante *Add files via upload*. |
-| 📁 `Actividad 3` | Resolución de la tercera actividad de la unidad. Subida mediante *Add files via upload*. |
+| Actividad | Tema | Qué incluye |
+|-----------|------|-------------|
+| [📁 Actividad2](Actividad2/) | Escritorio remoto (RDP) | Conexión Windows ↔ Ubuntu con xRDP y Remmina |
+| [📁 Actividad3](Actividad3/) | Cuentas, SSH y Webmin | Restricción de acceso por grupos y túnel SSH |
+
+Cada actividad tiene su `README.md` y el `enunciado.md` original.
 
 ---
 
