@@ -43,7 +43,7 @@ if [ "$activos" -eq $# ]; then
     exit 0
 else
     exit 1
-fi 
+fi
 # --------------------------------------------------------------
 # EJEMPLOS DE EJECUCIÓN
 #
