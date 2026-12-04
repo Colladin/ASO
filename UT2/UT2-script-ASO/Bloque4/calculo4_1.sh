@@ -28,16 +28,6 @@ echo "Resto:      $resto"
 echo "Porcentaje: $porcentaje %"
 
 # --------------------------------------------------------------
-# EJEMPLOS DE EJECUCIÓN
-#
-#   $ ./calcula.sh 17 5
-#   Suma:       22
-#   Resta:      12
-#   Producto:   85
-#   División:   3
-#   Resto:      2
-#   Porcentaje: 340.00 %
-#
 #   $ ./calcula.sh 17 0
 #   ./calcula.sh: line 23: numero1 / numero2: division by 0 (error token is "numero2")
 #   ./calcula.sh: line 25: numero1 % numero2: division by 0 (error token is "numero2")
@@ -46,3 +36,7 @@ echo "Porcentaje: $porcentaje %"
 #   Resta:      17
 #   Producto:   0
 #   División:
+#   Resto:
+#   Porcentaje: 
+# NOTA: el script sigue y muestra resultados vacíos. Se arregla en el 5.4.
+# --------------------------------------------------------------
