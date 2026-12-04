@@ -1,10 +1,13 @@
 #!/bin/bash
 
 nombre=$1
-dep=$2
-nscript=$0
+# NOTA: ${2:-Sistemas} = el segundo argumento o, si no hay, «Sistemas».
+dep=${2:-Sistemas}
 
-echo "Eres $nombre"
-echo "Estas en $dep"
+echo "Script:               $0"
+echo "Número de argumentos: $#"
+echo "Todos los argumentos: $*"
+echo "Hola $nombre, estás en $dep"
 
-echo "Hola $1, estas en $2"
+# NOTA: sin comillas, «Recursos Humanos» son DOS argumentos y dep vale
+#       solo «Recursos». Con "Recursos Humanos" es un único argumento.
