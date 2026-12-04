@@ -46,5 +46,9 @@ exit 0
 #   Producto:   85
 #   División:   3
 #   Resto:      2
-                                                                                                                                                                                                                            1,1      Comienzo
-
+#   Porcentaje: 340.00 %
+#
+#   $ ./calcula.sh 17 0; echo $?
+#   Error: el segundo número no puede ser 0 (no se puede dividir entre 0)
+#   1
+# --------------------------------------------------------------
