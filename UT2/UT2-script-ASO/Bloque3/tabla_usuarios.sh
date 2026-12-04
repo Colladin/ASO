@@ -1,4 +1,4 @@
-# !/bin/bash
+#!/bin/bash
 
 # NOTA: todas las filas usan el mismo formato de printf:
 #       %-12s = texto en 12 posiciones, alineado a la IZQUIERDA (por el -).
