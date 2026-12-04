@@ -1,5 +1,6 @@
 #!/bin/bash
+
 echo "$(date +%T) Inicio de la copia" >> "$HOME/copias.log"
-grep -v "^#" /etc/ssh/sshd_config | grep -v "^$" # config. sin comentarios ni 
-líneas vacías
+# Configuración de sshd sin comentarios ni líneas vacías.
+grep -v "^#" /etc/ssh/sshd_config | grep -v "^$"
 echo "Error: falta el nombre de usuario" >&2
