@@ -2,21 +2,7 @@
 
 Tercera actividad de la unidad.
 
-## 🎯 Enunciado
-
-> Describe aquí qué pedía la actividad.
-
-## 📄 Scripts
-
-| Script | Descripción |
-|--------|-------------|
-| `...` | ... |
-
-## ⚠️ Problemas y soluciones
-
-| Problema | Causa | Solución |
-|----------|-------|----------|
-| | | |
+> Pendiente de completar.
 
 ---
 
