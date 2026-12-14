@@ -11,7 +11,7 @@ Repositorio con las actividades, prácticas y scripts de la asignatura **ASO**, 
 | Unidad | Tema | Contenido |
 |--------|------|-----------|
 | [📗 UT1](UT1/) | Acceso remoto y cuentas | [Actividad 2](UT1/Actividad2/) (RDP) · [Actividad 3](UT1/Actividad3/) (cuentas, SSH y Webmin) |
-| [📘 UT2](UT2/) | Scripts en Bash | [Actividad 1](UT2/Actividad1/) · [Actividad 2](UT2/Actividad2/) · [Actividad 3](UT2/Actividad3/) · [Ejercicios por bloques](UT2/Ejercicios/) |
+| [📘 UT2](UT2/) | Scripts en Bash | [Actividad 1](UT2/Actividad1/) · [Actividad 2](UT2/Actividad2/) · [Actividad 3](UT2/Actividad3/) · [Ejercicios por bloques](UT2/UT2-script-ASO/) |
 | [📙 UT3](UT3/) | Active Directory (RA1) | [Actividad 1](UT3/Actividad1/) |
 
 ## 📂 Estructura
@@ -19,7 +19,7 @@ Repositorio con las actividades, prácticas y scripts de la asignatura **ASO**, 
 ```text
 ASO/
 ├── UT1/   Actividad2, Actividad3
-├── UT2/   Actividad1, Actividad2, Actividad3, Ejercicios (Bloque1–8)
+├── UT2/   Actividad1, Actividad2, Actividad3, UT2-script-ASO (Bloque1–8)
 ├── UT3/   Actividad1 (notas, evidencias y script de promoción)
 └── README.md
 ```
