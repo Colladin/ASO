@@ -23,8 +23,6 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 
 ## ✅ Apartado 3: Comprobaciones
 
-> Describe aquí qué se comprueba en este apartado y qué resultado esperabas.
-
 ### 3.1 Comprobación 1
 ![Comprobación 3.1](Evidencias/Nivelfuncional_Apartado3.png)
 
@@ -48,8 +46,6 @@ Valores que he usado en lugar de los del ejemplo. En todos los comandos se susti
 ---
 
 ## ✅ Apartado 5: Comprobaciones
-
-> Describe aquí qué se comprueba en este apartado y qué resultado esperabas.
 
 ### 5.1 Comprobación 1
 ![Comprobación 5.1](Evidencias/Comandos_Apartado5.png)
