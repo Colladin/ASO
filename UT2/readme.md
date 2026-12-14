@@ -13,11 +13,11 @@
 | [📁 Actividad1](Actividad1/) | Introducción a Bash: enunciado y capturas |
 | [📁 Actividad2](Actividad2/) | Comprobación de usuarios: `actividad2.sh` y `comp_usuario_fichero.sh` |
 | [📁 Actividad3](Actividad3/) | Tercera actividad de la unidad |
-| [📁 Ejercicios](Ejercicios/) | Los 22 scripts de la Actividad 1, ordenados en 8 bloques |
+| [📁 UT2-script-ASO](UT2-script-ASO/) | Los 22 scripts de la Actividad 1, ordenados en 8 bloques |
 
 ## 🗺️ Cómo se relaciona
 
-La **Actividad 1** es el guion de ejercicios. Sus scripts están en [`Ejercicios/`](Ejercicios/), uno por apartado, y las actividades 2 y 3 aplican lo aprendido.
+La **Actividad 1** es el guion de ejercicios. Sus scripts están en [`UT2-script-ASO/`](UT2-script-ASO/), uno por apartado, y las actividades 2 y 3 aplican lo aprendido.
 
 ---
 
