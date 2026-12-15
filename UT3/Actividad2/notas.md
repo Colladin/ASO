@@ -16,7 +16,7 @@ En esta práctica se ha diseñado y desplegado la estructura organizativa base d
 ### 1. Estructura de Unidades Organizativas
 Comprobación de las 8 unidades organizativas creadas y sus rutas (`DistinguishedName`) mediante `Get-ADOrganizationalUnit`:
 
-![Captura 1 - Unidades organizativas](evidencias/captura%201.png)
+![Captura 1 - Unidades organizativas](Evidencias/captura1.png)
 
 ### 2. Usuarios de Profesorado y cuenta deshabilitada
 Comprobación de los usuarios creados en `Profesorado` con sus atributos y verificación de que `pruiz` figura con `Enabled = False`:
