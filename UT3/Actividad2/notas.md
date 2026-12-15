@@ -21,12 +21,12 @@ Comprobación de las 8 unidades organizativas creadas y sus rutas (`Distinguishe
 ### 2. Usuarios de Profesorado y cuenta deshabilitada
 Comprobación de los usuarios creados en `Profesorado` con sus atributos y verificación de que `pruiz` figura con `Enabled = False`:
 
-![Captura 2 - Usuarios y cuenta deshabilitada](evidencias/captura%202.png)
+![Captura 2 - Usuarios y cuenta deshabilitada](Evidencias/captura2.png)
 
 ### 3. Grupos AGDLP y equipo cliente
 Comprobación de la pertenencia anidada en `DL_Materiales_M` (conteniendo `G_Profesorado`) y de la nueva ubicación del equipo cliente:
 
-![Captura 3 - Grupos AGDLP y equipo cliente](evidencias/captura%203.png)
+![Captura 3 - Grupos AGDLP y equipo cliente](Evidencias/captura3.png)
 
 ---
 
